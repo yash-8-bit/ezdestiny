@@ -1,10 +1,10 @@
-type MethodType = "GET" | "POST" | "DELETE" | "PUT" | "PATCH"
-type BodyType = "json" | "formData" | "none"
-type AuthType = "bearerToken" | "basic" | "none"
-type TabsType = "_headers" | "_auth" | "_body" | "_response"
+export type MethodType = "GET" | "POST" | "DELETE" | "PUT" | "PATCH"
+export type BodyType = "json" | "formData" | "none"
+export type AuthType = "bearerToken" | "basic" | "none"
+export type TabsType = "_headers" | "_auth" | "_body" | "_response"
 
 
-interface FormDataInputs {
+export interface FormDataInputs {
     id: string;
     name: string;
     tick: boolean;
@@ -12,24 +12,24 @@ interface FormDataInputs {
     file: File | null | undefined;
     type: "file" | "text"
 }
-interface KeyValuePair {
+export interface KeyValuePair {
     id: string;
     tick: boolean;
     key: string,
     value: string
 }
-interface AuthValues {
+export interface AuthValues {
     token: string;
     username: string;
     password: string
 }
-interface CustomResponseType {
+export interface CustomResponseType {
     data: any;
     headersData?:{
         [key : string]:string;
     };
     type?: "data" | "information" | "error";
-    Datatype?: "json" | "text";
+    Datatype?: "json" | "text" | "image";
     subtype?: string;
     statusCode?: number;
     totalTime?: number;

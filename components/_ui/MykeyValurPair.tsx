@@ -5,6 +5,7 @@ import { Checkbox } from '../ui/checkbox';
 import { Plus, X } from 'lucide-react';
 import { Input } from '../ui/input';
 import { Button } from '../ui/button';
+import { KeyValuePair } from '@/types/index.types';
 
 interface Props {
     value: string;

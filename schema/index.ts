@@ -37,7 +37,7 @@ export const FormDataSchema = z.object({
 })
 
 export const RequestSchema = z.object({
-    _url: z.url("Give a Valid Url").min(10, "Minimum length of url is 10").max(500, "Maximum length of url is 500"),
+    _url: z.url("Give a Valid Url").min(10, "Minimum length of url is 10"),
     _bodyType: z.enum(["json", "formData", "none"]).default("none"),
     _method: z.enum(["GET", "POST", "DELETE", "PUT", "PATCH"]),
     _json: z.string("Give a Valid Json").min(2, "Minmum length is 2").nullish(),
